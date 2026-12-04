@@ -1405,7 +1405,7 @@
         const safeTop = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--sat') || '0') || 0;
         root.style.setProperty('--app-vh', window.innerHeight * 0.01 + 'px');
         if (safeTop > 0) {
-          root.style.setProperty('--home-top-pad', `calc(${safeTop}px + 4px)`);
+          root.style.setProperty('--home-top-pad', `calc(${safeTop}px + 6px)`);
         } else {
           root.style.setProperty('--home-top-pad', `${Math.max(56, window.innerHeight * 0.08)}px`);
         }
